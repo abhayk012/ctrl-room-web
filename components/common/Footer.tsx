@@ -220,7 +220,7 @@ const Footer = () => {
               <div>
                 <p className="text-xs text-zinc-400 mb-1.5 font-medium">Guard App</p>
                 <div className="flex gap-2 md:gap-3">
-                  <Link href="https://apps.apple.com/us/app/guards-control-room/id6476892063" target="_blank">
+                  <Link href="https://apps.apple.com/gb/app/hitdesk/id6769823122" target="_blank">
                     <Image
                       src="/footer/appstore.png"
                       alt="Download Guards Control Room on App Store"

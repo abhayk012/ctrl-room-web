@@ -60,7 +60,7 @@ const LoginSelection = () => {
           >
             {/* Client Login Card */}
             <motion.a
-              href="https://client.ctrl-room.com/"
+              href="https://ctrl-client.ctrl-room.com/"
               target="_blank"
               rel="noopener noreferrer"
               variants={fadeIn}
@@ -85,7 +85,7 @@ const LoginSelection = () => {
 
             {/* Admin Login Card */}
             <motion.a
-              href="https://tenant.ctrl-room.com/"
+              href="https://ctrl-supplier.ctrl-room.com/"
               target="_blank"
               rel="noopener noreferrer"
               variants={fadeIn}
@@ -96,7 +96,7 @@ const LoginSelection = () => {
                   <ShieldUser className="w-8 h-8" />
                 </div>
                 <h2 className="text-2xl font-bold text-black mb-4 transition-colors group-hover:text-[#03353B]">
-                  Tenant Admin Dashboard
+                  Supplier Dashboard
                 </h2>
                 <p className="text-base text-[#3C3C3C] leading-relaxed mb-8">
                   Manage tenant settings, configure system-wide rules, monitor guard schedules, oversee global patrol points, and generate administrative analytics.

@@ -10,25 +10,25 @@ const Features = () => {
       id: "live-watch",
       title: "Live Watch & Map View",
       description: "Track guards, sites, patrol routes in real time",
-      image: "/features/Overview.webp",
+      image: "/Ctrl Room website 1.png",
     },
     {
       id: "attendance",
       title: "Smart Attendance & Timesheets",
       description: "GPS, QR, NFC-based check-in/out, instant timesheets",
-      image: "/features/Attendance.webp",
+      image: "/Ctrl Room website 2.png",
     },
     {
       id: "panic",
       title: "Panic & Incident Management",
       description: "Instant prevention with voice, chat & real-time location",
-      image: "/features/panic.webp",
+      image: "/Ctrl Room website 3.png",
     },
     {
       id: "reports",
       title: "Reports & Analytics",
       description: "Attendance, payroll, incidents, compliance",
-      image: "/features/Report.webp",
+      image: "/Ctrl Room website 4.png",
     },
   ];
 
