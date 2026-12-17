@@ -10,7 +10,7 @@ const Features = () => {
       id: "live-watch",
       title: "Live Watch & Map View",
       description: "Track guards, sites, patrol routes in real time",
-      image: "/Ctrl Room website 1.png",
+      image: "/Ctrl Room website 4.png",
     },
     {
       id: "attendance",
@@ -28,7 +28,7 @@ const Features = () => {
       id: "reports",
       title: "Reports & Analytics",
       description: "Attendance, payroll, incidents, compliance",
-      image: "/Ctrl Room website 4.png",
+      image: "/Ctrl Room website 1.png",
     },
   ];
 
