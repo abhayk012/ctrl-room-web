@@ -193,7 +193,7 @@ const Footer = () => {
 
             {/* App Store Buttons */}
             <div className="space-y-4 mb-6">
-              <div>
+              {/* <div>
                 <p className="text-xs text-zinc-400 mb-1.5 font-medium">Manager App</p>
                 <div className="flex gap-2 md:gap-3">
                   <Link href="https://apps.apple.com/us/app/ctrl-room/id6544798168" target="_blank">
@@ -215,7 +215,7 @@ const Footer = () => {
                     />
                   </Link>
                 </div>
-              </div>
+              </div> */}
 
               <div>
                 <p className="text-xs text-zinc-400 mb-1.5 font-medium">Guard App</p>
@@ -229,7 +229,7 @@ const Footer = () => {
                       className="h-8 md:h-10 w-auto bg-white rounded-[8px]"
                     />
                   </Link>
-                  <Link href="https://play.google.com/store/apps/details?id=com.thathwaa.controlroom&pli=1" target="_blank">
+                  <Link href="https://play.google.com/store/apps/details?id=co.uk.hitdesk.app&pcampaignid=web_share" target="_blank">
                     <Image
                       src="/footer/playstore.png"
                       alt="Get Guards Control Room on Google Play"

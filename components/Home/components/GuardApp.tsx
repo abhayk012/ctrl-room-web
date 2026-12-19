@@ -97,15 +97,37 @@ const GuardApp = () => {
             viewport={{ once: true, amount: 0.3 }}
             variants={phoneVariants}
           >
-            <div className="relative w-full h-[472px] max-h-[472px] max-w-[505px]">
-              <div className="relative w-full h-full rounded-[32px] overflow-hidden bg-white">
-                <Image
-                  src="/guardapp/Guradapp-screen.webp"
-                  alt="Guard App Interface"
-                  fill
-                  className="object-cover"
-                  priority
-                />
+            <div
+              className="relative w-full h-[472px] max-h-[472px] max-w-[505px] rounded-[32px] overflow-hidden flex items-end justify-center px-6"
+              style={{
+                background:
+                  "radial-gradient(circle at 50% 65%, #0B6A74 0%, #05444C 45%, #022C32 100%)",
+              }}
+            >
+              {/* iPhone Mockup */}
+              <div className="relative w-[238px] sm:w-[244px] h-[408px] rounded-t-[44px] bg-[#141416] p-[8px] pb-0 shadow-[0_20px_50px_rgba(0,0,0,0.45)] ring-1 ring-white/15">
+                {/* Left Side Buttons */}
+                <div className="absolute -left-[3px] top-[76px] w-[3px] h-[18px] bg-[#2A2A2E] rounded-l-sm" />
+                <div className="absolute -left-[3px] top-[108px] w-[3px] h-[34px] bg-[#2A2A2E] rounded-l-sm" />
+                <div className="absolute -left-[3px] top-[150px] w-[3px] h-[34px] bg-[#2A2A2E] rounded-l-sm" />
+                {/* Right Side Button */}
+                <div className="absolute -right-[3px] top-[120px] w-[3px] h-[48px] bg-[#2A2A2E] rounded-r-sm" />
+
+                {/* Screen */}
+                <div className="relative w-full h-full rounded-t-[36px] overflow-hidden bg-white">
+                  {/* Dynamic Island */}
+                  <div className="absolute top-[7px] left-1/2 -translate-x-1/2 z-10 w-[64px] h-[18px] bg-black rounded-full flex items-center justify-end pr-[5px]">
+                    <div className="w-[6px] h-[6px] rounded-full bg-[#1a1a2e] ring-1 ring-white/10" />
+                  </div>
+
+                  <Image
+                    src="/guardapp/screenshot1.jpeg"
+                    alt="Guard App Interface"
+                    fill
+                    className="object-cover object-top"
+                    priority
+                  />
+                </div>
               </div>
             </div>
           </motion.div>
